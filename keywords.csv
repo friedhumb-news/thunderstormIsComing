@@ -2,7 +2,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gewitter',de,Hazard,#ff0000,#ff0000,3,0.1104127379914684
 '+Hagel -CDU',de,Hazard,#ff0000,#ff0000,1,0.0504475424212296
 'Gewitter Warnung',de,Mitigation,#00ff00,#00ff00,1,0.040552149650006
-'Blitzableiter',de,Adaptation,#0000ff,#0000ff,1,0.022271617193807748
+'Blitzableiter',de,Adaptation,#0000ff,#0000ff,1,0.020581039614736542
 'Blitz Feuer',de,Impacts,#ffff00,#ffff00,1,0.0201848198469598
 'Blitz und Donner',de,Hazard,#ff0000,#ff0000,1,0.0146420531739258
 'Gewitterzelle',de,Causes,#00ffff,#00ffff,1,0.0126211055870233
