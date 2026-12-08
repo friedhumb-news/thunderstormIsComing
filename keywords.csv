@@ -4,7 +4,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gewitter Warnung',de,Mitigation,#00ff00,#00ff00,1,0.040552149650006
 'Blitz Feuer',de,Impacts,#ffff00,#ffff00,1,0.0201848198469598
 'Blitzableiter',de,Adaptation,#0000ff,#0000ff,1,0.018994033672526
-'Blitz und Donner',de,Hazard,#ff0000,#ff0000,1,0.012521577668161366
+'Blitz und Donner',de,Hazard,#ff0000,#ff0000,1,0.0125215776681613
 'Gewitterzelle',de,Causes,#00ffff,#00ffff,1,0.0107279697489698
 'Hagelschaden',de,Impacts,#ffff00,#ffff00,1,0.0004784850846288
-'Ambosswolken',de,Causes,#00ffff,#00ffff,1,1.5255045342534364e-09
+'Ambosswolken',de,Causes,#00ffff,#00ffff,1,1.2966788541154208e-09
