@@ -1,10 +1,10 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gewitter',de,Hazard,#ff0000,#ff0000,3,0.1104127379914684
 '+Hagel -CDU',de,Hazard,#ff0000,#ff0000,1,0.0504475424212296
-'Gewitter Warnung',de,Mitigation,#00ff00,#00ff00,1,0.040552149650006
+'Gewitter Warnung',de,Mitigation,#00ff00,#00ff00,1,0.0353694172025051
 'Blitz Feuer',de,Impacts,#ffff00,#ffff00,1,0.0201848198469598
 'Blitzableiter',de,Adaptation,#0000ff,#0000ff,1,0.0174950786216471
 'Blitz und Donner',de,Hazard,#ff0000,#ff0000,1,0.0125215776681613
 'Gewitterzelle',de,Causes,#00ffff,#00ffff,1,0.0091188042866243
 'Hagelschaden',de,Impacts,#ffff00,#ffff00,1,0.0004784850846288
-'Ambosswolken',de,Causes,#00ffff,#00ffff,1,4.890418017508104e-10
+'Ambosswolken',de,Causes,#00ffff,#00ffff,1,4.890418017508103e-10
